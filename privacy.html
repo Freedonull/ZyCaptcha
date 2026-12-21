@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy / 隐私政策 — ZyCaptcha</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #ecfdf5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 840px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 40px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.3px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 20px; }
+    .lang-nav {
+      display: inline-flex; gap: 10px; padding: 6px 12px;
+      background: var(--accent-soft); border-radius: 999px; font-size: 14px; font-weight: 600;
+      margin-bottom: 24px;
+    }
+    .lang-nav a { color: var(--accent); text-decoration: none; }
+    .lang-nav a:hover { text-decoration: underline; }
+    h2 {
+      margin: 32px 0 12px; padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      font-size: 22px; color: var(--accent);
+    }
+    h3 { margin: 22px 0 8px; font-size: 17px; }
+    p, li { color: #1e293b; font-size: 15px; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    code {
+      background: #f1f5f9; padding: 2px 6px; border-radius: 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px; color: #0f172a;
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 36px 0; }
+    @media (max-width: 640px) {
+      .card { padding: 24px 20px; }
+      h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card">
+      <h1>Privacy Policy / 隐私政策 — ZyCaptcha</h1>
+      <div class="meta">Last updated / 最后更新日期：2026-12-18</div>
+      <nav class="lang-nav">
+        <a href="#english">English</a>
+        <span>|</span>
+        <a href="#zh-cn">中文</a>
+      </nav>
+
+      <section id="english">
+        <h2>English</h2>
+
+        <h3>1. Overview</h3>
+        <p><strong>ZyCaptcha</strong> is a browser extension that detects CAPTCHAs on web pages, solves standard text/image CAPTCHAs locally offline, and optionally sends other CAPTCHA tasks to a third-party CAPTCHA-solving service chosen and configured by the user.</p>
+        <ul>
+          <li>We operate <strong>no backend server</strong>, require <strong>no account</strong>, collect <strong>no analytics or telemetry</strong>, and <strong>do not sell or share</strong> user data with advertisers or data brokers.</li>
+        </ul>
+
+        <h3>2. Data Stored Locally</h3>
+        <p>All extension settings are stored solely in your browser's local storage (<code>chrome.storage.local</code>):</p>
+        <ul>
+          <li>Enabled switches, per-type interaction mode, per-CAPTCHA platform assignment, polling intervals, and language preference.</li>
+          <li>Third-party solver API keys you enter (stored locally; never sent to the extension developer).</li>
+          <li>Optional proxy settings and credentials you enter (stored locally; never sent to the extension developer).</li>
+        </ul>
+        <p>You can inspect, export, reset, or clear this data at any time from the extension popup (<strong>Settings → Reset to default</strong>) or by uninstalling the extension.</p>
+
+        <h3>3. Data Sent to Third-Party Services</h3>
+        <p>No data is transmitted externally by default. Outbound requests occur <strong>only when you explicitly enable a third-party solver platform, provide your own API key, and trigger a solve or balance check</strong>.</p>
+        <p>Depending on the CAPTCHA type, the extension sends only the parameters required by the selected provider's API directly from your browser to that provider:</p>
+        <ul>
+          <li>Your API key for the selected provider (and the extension's developer integration ID, such as <code>softID</code> / <code>appId</code>, where supported).</li>
+          <li>The URL of the page containing the CAPTCHA (<code>websiteURL</code> / <code>siteReferer</code>).</li>
+          <li>Public CAPTCHA widget parameters (e.g., sitekey, version, action, challenge, enterprise payload, or CAPTCHA iframe URL).</li>
+          <li>For image/text CAPTCHAs (only when local OCR is disabled or fallback-to-platform is explicitly enabled): the cropped CAPTCHA image (base64).</li>
+          <li>For certain CAPTCHA types (e.g., DataDome): your browser's <code>User-Agent</code> string.</li>
+          <li>If you enable solver proxy settings: the proxy host, port, and optional username/password.</li>
+        </ul>
+        <p>Supported third-party providers (each governed by its own privacy policy):</p>
+        <ul>
+          <li>YesCaptcha (<code>https://api.yescaptcha.com</code>)</li>
+          <li>2Captcha (<code>https://api.2captcha.com</code>)</li>
+          <li>CapSolver (<code>https://api.capsolver.com</code>)</li>
+          <li>EzCaptcha (<code>https://api.ez-captcha.com</code>)</li>
+          <li>CaptchaRun (<code>https://api.captcha-run.com</code>)</li>
+        </ul>
+
+        <h3>4. Local Offline OCR</h3>
+        <p>When local text CAPTCHA recognition is enabled (default), inference runs entirely offline inside the browser's offscreen document using the bundled ONNX model and WebAssembly runtime. Images processed by local OCR do not leave your device unless you enable fallback to a third-party solver.</p>
+
+        <h3>5. Permissions Used</h3>
+        <ul>
+          <li><code>storage</code>: Save and read your local configuration and API keys.</li>
+          <li><code>offscreen</code>: Run the bundled ONNX Runtime Web (WebAssembly) OCR engine offline in Manifest V3 (Service Workers have no DOM/Canvas).</li>
+          <li><code>debugger</code>: Attached temporarily to the active tab and immediately detached afterward, solely for (a) capturing a cropped cross-origin text CAPTCHA image when HTML Canvas is tainted, and (b) performing a user-configured simulated click on Cloudflare Turnstile checkboxes.</li>
+          <li>Content script access (<code>&lt;all_urls&gt;</code>): Required because CAPTCHAs can appear on any website the user visits. The script stays idle when the extension or all CAPTCHA types are disabled.</li>
+        </ul>
+
+        <h3>6. Affiliate &amp; Referral Links</h3>
+        <p>The extension popup includes optional "Register" links to third-party CAPTCHA-solving platforms (some contain referral parameters) and may pass a developer integration identifier (<code>softID</code> / <code>appId</code>) on API requests. Links are opened only when you explicitly click them.</p>
+
+        <h3>7. Remote Code</h3>
+        <p>ZyCaptcha does <strong>not</strong> load or execute remotely hosted code. All JavaScript, WebAssembly binaries, and OCR model files are bundled inside the extension package.</p>
+
+        <h3>8. Contact</h3>
+        <p>If you have questions about this Privacy Policy, please contact: <a href="mailto:freedonull@gmail.com"><code>freedonull@gmail.com</code></a></p>
+      </section>
+
+      <hr />
+
+      <section id="zh-cn">
+        <h2>中文</h2>
+
+        <h3>1. 概述</h3>
+        <p><strong>ZyCaptcha（万能验证码助手）</strong> 是一款浏览器扩展：检测网页上的验证码，默认通过内置离线模型识别文本/图片验证码，并在用户主动配置后，将其他类型的验证码任务发送至用户自选的第三方打码平台求解。</p>
+        <ul>
+          <li>本扩展<strong>无开发者后端服务器</strong>、<strong>无需注册账号</strong>、<strong>不收集任何统计或遥测数据</strong>，<strong>不向广告商或数据经纪商出售、共享用户数据</strong>。</li>
+        </ul>
+
+        <h3>2. 本地存储的数据</h3>
+        <p>所有配置均仅保存在你的浏览器本地存储（<code>chrome.storage.local</code>）中：</p>
+        <ul>
+          <li>开关状态、各类型交互模式、各验证码类型的平台分配、轮询参数、界面语言偏好。</li>
+          <li>你自行填入的第三方打码平台 API Key（仅存本地，不会发送给扩展开发者）。</li>
+          <li>你自行填入的可选代理配置与凭据（仅存本地，不会发送给扩展开发者）。</li>
+        </ul>
+        <p>你可随时在扩展弹窗中（<strong>配置 → 恢复默认</strong>）清空数据，或通过卸载扩展彻底删除。</p>
+
+        <h3>3. 发送至第三方服务的数据</h3>
+        <p>默认情况下扩展不对外发送任何数据。<strong>仅当你主动启用某个第三方打码平台、填入自己的 API Key 并触发识别或余额查询时</strong>，浏览器才会直接向该平台 API 发送请求。</p>
+        <p>按验证码类型不同，仅发送平台接口所需的最小参数：</p>
+        <ul>
+          <li>对应平台的 API Key（以及平台支持的开发者集成标识，如 <code>softID</code> / <code>appId</code>）。</li>
+          <li>验证码所在页面 URL（<code>websiteURL</code> / <code>siteReferer</code>）。</li>
+          <li>验证码组件的公开参数（如 sitekey、版本、action、challenge、enterprise payload 或验证码 iframe URL）。</li>
+          <li>文本/图片验证码图片（base64，仅在关闭本地识别或主动开启「免费失败回退平台」时发送）。</li>
+          <li>部分验证码类型（如 DataDome）所需的浏览器 <code>User-Agent</code>。</li>
+          <li>如你开启了「打码代理」，将随任务提交代理地址、端口及可选用户名/密码。</li>
+        </ul>
+        <p>支持的第三方平台（数据处理受各平台自身隐私政策约束）：</p>
+        <ul>
+          <li>YesCaptcha（<code>https://api.yescaptcha.com</code>）</li>
+          <li>2Captcha（<code>https://api.2captcha.com</code>）</li>
+          <li>CapSolver（<code>https://api.capsolver.com</code>）</li>
+          <li>EzCaptcha（<code>https://api.ez-captcha.com</code>）</li>
+          <li>CaptchaRun（<code>https://api.captcha-run.com</code>）</li>
+        </ul>
+
+        <h3>4. 本地离线 OCR</h3>
+        <p>开启文本验证码本地识别（默认开启）时，推理完全在浏览器内置的 offscreen document 中使用随包分发的 ONNX 模型与 WebAssembly 离线运行。除非你主动开启「免费失败回退平台」，否则图片不会离开你的设备。</p>
+
+        <h3>5. 权限说明</h3>
+        <ul>
+          <li><code>storage</code>：在本地保存与读取配置和 API Key。</li>
+          <li><code>offscreen</code>：在 Manifest V3 下运行内置的 ONNX Runtime Web（WebAssembly）本地离线 OCR 引擎（Service Worker 无 DOM/Canvas）。</li>
+          <li><code>debugger</code>：仅在以下两种场景临时附着当前标签页并在完成后立即断开（<code>detach</code>）：(a) 跨域文本验证码图片因 Canvas 同源限制无法读取像素时截取该图片区域；(b) 执行用户配置的 Cloudflare Turnstile 免费仿真点击。</li>
+          <li>内容脚本（<code>&lt;all_urls&gt;</code>）：由于验证码可能出现在用户访问的任意网站，需要在网页上下文检测与回填结果。全局关闭或全部类型关闭时不执行扫描与注入。</li>
+        </ul>
+
+        <h3>6. 推荐链接与开发者标识</h3>
+        <p>弹窗中包含指向第三方打码平台的「去注册」链接（部分含邀请返佣参数），并在部分平台 API 请求中附带开发者标识（<code>softID</code> / <code>appId</code>）。注册链接仅在你主动点击时打开。</p>
+
+        <h3>7. 远程托管代码</h3>
+        <p>ZyCaptcha <strong>不加载也不执行</strong>任何远程托管代码。所有 JavaScript、WebAssembly 与 OCR 模型文件均完整打包在扩展包内。</p>
+
+        <h3>8. 联系方式</h3>
+        <p>如对本隐私政策有任何疑问，请联系：<a href="mailto:freedonull@gmail.com"><code>freedonull@gmail.com</code></a></p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

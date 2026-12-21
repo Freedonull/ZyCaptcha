@@ -9,9 +9,9 @@
 [![Version](https://img.shields.io/badge/version-v0.8.0-0f766e?style=flat-square)](https://github.com/Freedonull/ZyCaptcha/releases/latest)
 [![Browsers](https://img.shields.io/badge/Chrome%20%7C%20Edge%20%7C%20Firefox-MV3%20%2F%20MV2-2563eb?style=flat-square)](https://github.com/Freedonull/ZyCaptcha/releases/latest)
 [![CAPTCHAs](https://img.shields.io/badge/支持验证码-14%20种-059669?style=flat-square)](#支持矩阵)
-[![Privacy](https://img.shields.io/badge/隐私-无后端%20%7C%20零遥测-475569?style=flat-square)](https://freedonull.github.io/zycaptcha-privacy/)
+[![Privacy](https://img.shields.io/badge/隐私-无后端%20%7C%20零遥测-475569?style=flat-square)](https://freedonull.github.io/ZyCaptcha/privacy.html)
 
-[立即下载 v0.8.0](https://github.com/Freedonull/ZyCaptcha/releases/latest) · [完整使用手册](docs/user-guide.md) · [页面自动化 SDK](docs/sdk.md) · [隐私政策](https://freedonull.github.io/zycaptcha-privacy/)
+[立即下载 v0.8.0](https://github.com/Freedonull/ZyCaptcha/releases/latest) · [完整使用手册](docs/user-guide.md) · [页面自动化 SDK](docs/sdk.md) · [隐私政策](https://freedonull.github.io/ZyCaptcha/privacy.html)
 
 </div>
 
@@ -80,7 +80,7 @@
 
 - **[完整使用手册（docs/user-guide.md）](docs/user-guide.md)**：快速开始、功能与配置全参考、代理支持说明、工作原理、常见问题与错误码速查
 - **[页面自动化 SDK（docs/sdk.md）](docs/sdk.md)**：CustomEvent 协议、7 个接口入参与返回、DrissionPage / Playwright 完整代码示例
-- **[隐私政策（PRIVACY.md）](PRIVACY.md)** / **[在线阅读](https://freedonull.github.io/zycaptcha-privacy/)**：本地存储、第三方接口传输范围与权限说明
+- **[隐私政策（PRIVACY.md）](PRIVACY.md)** / **[在线阅读](https://freedonull.github.io/ZyCaptcha/privacy.html)**：本地存储、第三方接口传输范围与权限说明
 
 ---
 
